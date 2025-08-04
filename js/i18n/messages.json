@@ -1,0 +1,57 @@
+{
+  "es": {
+    "title": "Inventario de Plantas",
+    "desc": "Aplicación para inventario y reconocimiento de plantas",
+    "start": "Comenzar",
+    "user": "Nombre de Usuario",
+    "capture": "Capturar Foto",
+    "save": "Guardar Registro",
+    "logout": "Cerrar Sesión",
+    "manual": "Manual de Usuario",
+    "contact": "Contacto del Desarrollador"
+  },
+  "en": {
+    "title": "Plant Inventory",
+    "desc": "App for plant inventory and identification",
+    "start": "Start",
+    "user": "User Name",
+    "capture": "Capture Photo",
+    "save": "Save Record",
+    "logout": "Logout",
+    "manual": "User Manual",
+    "contact": "Developer Contact"
+  },
+  "id": {
+    "title": "Inventaris Tanaman",
+    "desc": "Aplikasi untuk inventaris dan identifikasi tanaman",
+    "start": "Mulai",
+    "user": "Nama Pengguna",
+    "capture": "Ambil Foto",
+    "save": "Simpan",
+    "logout": "Keluar",
+    "manual": "Panduan Pengguna",
+    "contact": "Kontak Pengembang"
+  },
+  "hi": {
+    "title": "पौधा सूची",
+    "desc": "पौधों की सूची और पहचान के लिए ऐप",
+    "start": "शुरू करें",
+    "user": "उपयोगकर्ता नाम",
+    "capture": "फोटो लें",
+    "save": "सहेजें",
+    "logout": "लॉगआउट",
+    "manual": "उपयोगकर्ता मार्गदर्शिका",
+    "contact": "डेवलपर संपर्क"
+  },
+  "no": {
+    "title": "Planteinventar",
+    "desc": "App for planteinventar og identifikasjon",
+    "start": "Start",
+    "user": "Brukernavn",
+    "capture": "Ta bilde",
+    "save": "Lagre",
+    "logout": "Logg ut",
+    "manual": "Brukermanual",
+    "contact": "Utviklerkontakt"
+  }
+}

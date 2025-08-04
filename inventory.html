@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Inventario Personal - Plantas</title>
+    <meta name="description" content="Catálogo personal de plantas registradas">
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        .plant-card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .plant-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        .plant-image {
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div id="inventory-root"></div>
+    <script type="text/babel" src="js/utils/db.js"></script>
+    <script type="text/babel" src="js/utils/session.js"></script>
+    <script type="text/babel" src="js/utils/plantIdentification.js"></script>
+    <script type="text/babel" src="js/utils/generalDatabase.js"></script>
+    <script type="text/babel" src="js/components/InventoryCatalog.js"></script>
+    <script type="text/babel" src="js/inventory-app.js"></script>
+</body>
+</html>
